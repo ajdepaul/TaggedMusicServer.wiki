@@ -24,6 +24,6 @@ Route for interacting with a user's audio files.
 
 **{file}:** The name the file should be uploaded with.
 
-#### Body: form-data
+**Body: form-data**
 
 *file:* The file to upload.
