@@ -1,17 +1,17 @@
-Route used for creating JSON web tokens that provide access to a user's library.
+Route for creating JSON web tokens that provide access to a user's library.
 
 ***
 
 #### `POST /login`
 
-**Content-Type:** application/json
+*Retrieve a JSON web token according to user credentials.*
 
 #### Body: JSON
 
-*username:* the username of the account to sign into  
+*username:* The username of the account.  
 *type:* string
 
-*password:* the password of the account  
+*password:* The password of the account.  
 *type:* string
 
 #### Response: JSON
