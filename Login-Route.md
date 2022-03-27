@@ -6,7 +6,7 @@ Route for creating JSON web tokens that provide access to a user's library.
 
 *Retrieve a JSON web token according to user credentials.*
 
-#### Body: JSON
+**Body: JSON**
 
 *username:* The username of the account.  
 *type:* string
@@ -14,7 +14,7 @@ Route for creating JSON web tokens that provide access to a user's library.
 *password:* The password of the account.  
 *type:* string
 
-#### Response: JSON
+**Response: JSON**
 
 *token:* JWT Token  
 *type:* string
