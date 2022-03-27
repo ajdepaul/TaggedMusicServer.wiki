@@ -4,7 +4,7 @@ Route for interacting with a user's audio files.
 
 #### `GET /audio/{id}/{file}`
 
-*Retrieve an audio file from a user's library.*
+Retrieve an audio file from a user's library.
 
 **Headers**
 - **Authorization:** Bearer {JWT}
@@ -20,7 +20,9 @@ Route for interacting with a user's audio files.
 
 #### `POST /audio/{id}/{file}`
 
-*Upload a song to a user's library.*
+Upload a song to a user's library.
+
+*TODO move to song route*
 
 **Headers**
 - **Authorization:** Bearer {JWT}
