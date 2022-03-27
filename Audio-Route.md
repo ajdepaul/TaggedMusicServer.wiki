@@ -6,11 +6,15 @@ Route for interacting with a user's audio files.
 
 *Retrieve an audio file from a user's library.*
 
-**Authorization:** Bearer {JWT}
+**Headers**
+- **Authorization:** Bearer {JWT}
 
-**{id}:** The user's id to retrieve files from. Requires authorization through JWT.
+**Parameters**
+- **{id}:** The user's id to retrieve files from. Requires authorization through JWT.
+- **{file}:** The name of the file to retrieve.
 
-**{file}:** The name of the file to retrieve.
+**Response: attachment**  
+*The requested audio file.*
 
 ***
 
@@ -18,12 +22,15 @@ Route for interacting with a user's audio files.
 
 *Upload a song to a user's library.*
 
-**Authorization:** Bearer {JWT}
+**Headers**
+- **Authorization:** Bearer {JWT}
 
-**{id}:** The user's id to upload files to. Requires authorization through JWT.
-
-**{file}:** The name the file should be uploaded with.
+**Parameters**
+- **{id}:** The user's id to upload files to. Requires authorization through JWT.
+- **{file}:** The name the file should be uploaded with.
 
 **Body: form-data**
+- *file:* The file to upload.
 
-*file:* The file to upload.
+**Response: text**  
+*"File uploaded"*
