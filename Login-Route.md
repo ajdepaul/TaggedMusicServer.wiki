@@ -4,7 +4,7 @@ Route for creating JSON web tokens that provide access to a user's library.
 
 #### `POST /login`
 
-*Retrieve a JSON web token according to user credentials.*
+Retrieve a JSON web token according to user credentials.
 
 **Body: JSON**
 - *username:* The username of the account.  
