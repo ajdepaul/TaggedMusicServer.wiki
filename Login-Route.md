@@ -1,3 +1,5 @@
+Route used for creating JSON web tokens that provide access to a user's library.
+
 #### `POST /login`  
 **Content-Type:** application/json
 
