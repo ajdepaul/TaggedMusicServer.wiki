@@ -1,5 +1,3 @@
-# Tagged Music Server API
-
 API reference for interacting with a Tagged Music Server.
 
 ## Routes
